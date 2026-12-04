@@ -6,6 +6,15 @@ public class Main {
     private static final ComplaintService service = new ComplaintService();
 
     public static void main(String[] args) {
+        if (args.length > 0 && "--cli".equalsIgnoreCase(args[0])) {
+            runConsole();
+        } else {
+            System.out.println("Launching ComplaintHub Java Swing GUI...");
+            ComplaintGUI.main(args);
+        }
+    }
+
+    public static void runConsole() {
         System.out.println("===== COMPLAINT REGISTRATION AND TRACKING SYSTEM =====");
         boolean running = true;
         while (running) {

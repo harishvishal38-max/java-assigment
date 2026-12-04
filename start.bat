@@ -47,7 +47,7 @@ if not exist "bin\Main.class" (
 )
 echo Running Java Application...
 echo.
-java -cp bin Main
+java -cp bin Main --cli
 pause
 goto end
 
